@@ -1,0 +1,1 @@
+Especificação de Requisitos do Software: https://docs.google.com/document/d/1PCRxCqiim57ph7al2W_o0klquC3tbfvxAA6y6ymooWI/edit?usp=sharing
